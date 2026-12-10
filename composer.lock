@@ -1933,16 +1933,16 @@
         },
         {
             "name": "symfony/discord-notifier",
-            "version": "v8.2.0",
+            "version": "v8.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/discord-notifier.git",
-                "reference": "9136c9500155dcb6feb0d294f5d303fb2fcad7ba"
+                "reference": "39f6fa4c75737bf28457adcf76525dc5a5aa16b5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/discord-notifier/zipball/9136c9500155dcb6feb0d294f5d303fb2fcad7ba",
-                "reference": "9136c9500155dcb6feb0d294f5d303fb2fcad7ba",
+                "url": "https://api.github.com/repos/symfony/discord-notifier/zipball/39f6fa4c75737bf28457adcf76525dc5a5aa16b5",
+                "reference": "39f6fa4c75737bf28457adcf76525dc5a5aa16b5",
                 "shasum": ""
             },
             "require": {
@@ -1981,7 +1981,7 @@
                 "notifier"
             ],
             "support": {
-                "source": "https://github.com/symfony/discord-notifier/tree/v8.2.0"
+                "source": "https://github.com/symfony/discord-notifier/tree/v8.2.1"
             },
             "funding": [
                 {
@@ -2001,8 +2001,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-02T05:46:44+00:00",
-            "published-time": "2026-11-28T12:13:33+00:00"
+            "time": "2026-12-07T18:36:22+00:00",
+            "published-time": "2026-12-10T12:18:11+00:00"
         },
         {
             "name": "symfony/doctrine-bridge",
@@ -4181,16 +4181,16 @@
         },
         {
             "name": "symfony/runtime",
-            "version": "v8.2.0",
+            "version": "v8.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/runtime.git",
-                "reference": "c4ed440d11fe370e421549e6bd3eb4e96fcad8d5"
+                "reference": "f73948381537bee9c97662d36ffe17d5658c9131"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/runtime/zipball/c4ed440d11fe370e421549e6bd3eb4e96fcad8d5",
-                "reference": "c4ed440d11fe370e421549e6bd3eb4e96fcad8d5",
+                "url": "https://api.github.com/repos/symfony/runtime/zipball/f73948381537bee9c97662d36ffe17d5658c9131",
+                "reference": "f73948381537bee9c97662d36ffe17d5658c9131",
                 "shasum": ""
             },
             "require": {
@@ -4241,7 +4241,7 @@
                 "runtime"
             ],
             "support": {
-                "source": "https://github.com/symfony/runtime/tree/v8.2.0"
+                "source": "https://github.com/symfony/runtime/tree/v8.2.1"
             },
             "funding": [
                 {
@@ -4261,8 +4261,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-12T16:19:10+00:00",
-            "published-time": "2026-11-28T12:13:26+00:00"
+            "time": "2026-11-28T16:34:09+00:00",
+            "published-time": "2026-12-10T12:18:48+00:00"
         },
         {
             "name": "symfony/service-contracts",
@@ -4584,16 +4584,16 @@
         },
         {
             "name": "symfony/telegram-notifier",
-            "version": "v8.2.0",
+            "version": "v8.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/telegram-notifier.git",
-                "reference": "d2651f6c5948a0ab753aa51050c4a6942a71c0c1"
+                "reference": "4bb410c2e53c18a4d4f22fafa4f1e8969160dc14"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/telegram-notifier/zipball/d2651f6c5948a0ab753aa51050c4a6942a71c0c1",
-                "reference": "d2651f6c5948a0ab753aa51050c4a6942a71c0c1",
+                "url": "https://api.github.com/repos/symfony/telegram-notifier/zipball/4bb410c2e53c18a4d4f22fafa4f1e8969160dc14",
+                "reference": "4bb410c2e53c18a4d4f22fafa4f1e8969160dc14",
                 "shasum": ""
             },
             "require": {
@@ -4632,7 +4632,7 @@
                 "telegram"
             ],
             "support": {
-                "source": "https://github.com/symfony/telegram-notifier/tree/v8.2.0"
+                "source": "https://github.com/symfony/telegram-notifier/tree/v8.2.1"
             },
             "funding": [
                 {
@@ -4652,8 +4652,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-02T05:46:44+00:00",
-            "published-time": "2026-11-28T12:13:30+00:00"
+            "time": "2026-12-07T19:34:45+00:00",
+            "published-time": "2026-12-10T12:19:52+00:00"
         },
         {
             "name": "symfony/twilio-notifier",
@@ -10011,16 +10011,16 @@
         },
         {
             "name": "symfony/browser-kit",
-            "version": "v8.2.0",
+            "version": "v8.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/browser-kit.git",
-                "reference": "8f252d66dca1bb90f70fe6aef05b1eaae81630bc"
+                "reference": "84f59fa50ee54efdc9de543ec11759ebbcf848f1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/browser-kit/zipball/8f252d66dca1bb90f70fe6aef05b1eaae81630bc",
-                "reference": "8f252d66dca1bb90f70fe6aef05b1eaae81630bc",
+                "url": "https://api.github.com/repos/symfony/browser-kit/zipball/84f59fa50ee54efdc9de543ec11759ebbcf848f1",
+                "reference": "84f59fa50ee54efdc9de543ec11759ebbcf848f1",
                 "shasum": ""
             },
             "require": {
@@ -10060,7 +10060,7 @@
             "description": "Simulates the behavior of a web browser, allowing you to make requests, click on links and submit forms programmatically",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/browser-kit/tree/v8.2.0"
+                "source": "https://github.com/symfony/browser-kit/tree/v8.2.1"
             },
             "funding": [
                 {
@@ -10080,8 +10080,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T14:09:33+00:00",
-            "published-time": "2026-11-28T12:11:47+00:00"
+            "time": "2026-12-05T15:43:54+00:00",
+            "published-time": "2026-12-10T12:19:23+00:00"
         },
         {
             "name": "symfony/css-selector",
