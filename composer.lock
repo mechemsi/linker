@@ -1933,16 +1933,16 @@
         },
         {
             "name": "symfony/discord-notifier",
-            "version": "v8.2.1",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/discord-notifier.git",
-                "reference": "39f6fa4c75737bf28457adcf76525dc5a5aa16b5"
+                "reference": "1736ed6da46413ce2531dc33703a6354b250fba4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/discord-notifier/zipball/39f6fa4c75737bf28457adcf76525dc5a5aa16b5",
-                "reference": "39f6fa4c75737bf28457adcf76525dc5a5aa16b5",
+                "url": "https://api.github.com/repos/symfony/discord-notifier/zipball/1736ed6da46413ce2531dc33703a6354b250fba4",
+                "reference": "1736ed6da46413ce2531dc33703a6354b250fba4",
                 "shasum": ""
             },
             "require": {
@@ -1981,7 +1981,7 @@
                 "notifier"
             ],
             "support": {
-                "source": "https://github.com/symfony/discord-notifier/tree/v8.2.1"
+                "source": "https://github.com/symfony/discord-notifier/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -2001,8 +2001,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-07T18:36:22+00:00",
-            "published-time": "2026-12-10T12:18:11+00:00"
+            "time": "2026-12-16T07:35:04+00:00",
+            "published-time": "2026-12-16T08:39:04+00:00"
         },
         {
             "name": "symfony/doctrine-bridge",
