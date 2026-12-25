@@ -103,7 +103,7 @@
         "codeception/module-doctrine": "^3.3",
         "codeception/module-phpbrowser": ">=4",
         "codeception/module-rest": "^3.4.3",
-        "codeception/module-symfony": "^3.8",
+        "codeception/module-symfony": "^3.12",
         "friendsofphp/php-cs-fixer": "^3.95.33",
         "phpstan/phpstan": "^2.4.1",
         "phpstan/phpstan-doctrine": "^2.1.10",
