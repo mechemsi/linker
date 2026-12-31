@@ -1933,16 +1933,16 @@
         },
         {
             "name": "symfony/discord-notifier",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/discord-notifier.git",
-                "reference": "1736ed6da46413ce2531dc33703a6354b250fba4"
+                "reference": "bd9086912da6328b50fdf1a3c58c57c672a544ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/discord-notifier/zipball/1736ed6da46413ce2531dc33703a6354b250fba4",
-                "reference": "1736ed6da46413ce2531dc33703a6354b250fba4",
+                "url": "https://api.github.com/repos/symfony/discord-notifier/zipball/bd9086912da6328b50fdf1a3c58c57c672a544ef",
+                "reference": "bd9086912da6328b50fdf1a3c58c57c672a544ef",
                 "shasum": ""
             },
             "require": {
@@ -1981,7 +1981,7 @@
                 "notifier"
             ],
             "support": {
-                "source": "https://github.com/symfony/discord-notifier/tree/v8.2.2"
+                "source": "https://github.com/symfony/discord-notifier/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -2001,8 +2001,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T07:35:04+00:00",
-            "published-time": "2026-12-16T08:39:04+00:00"
+            "time": "2026-12-26T18:02:27+00:00",
+            "published-time": "2026-12-30T11:13:49+00:00"
         },
         {
             "name": "symfony/doctrine-bridge",
@@ -4662,16 +4662,16 @@
         },
         {
             "name": "symfony/twilio-notifier",
-            "version": "v8.2.0",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/twilio-notifier.git",
-                "reference": "76744546714d1f62865da55044090842fc75df98"
+                "reference": "121d105d6a9dd49165c7fd1ada375bd63f8fb692"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/twilio-notifier/zipball/76744546714d1f62865da55044090842fc75df98",
-                "reference": "76744546714d1f62865da55044090842fc75df98",
+                "url": "https://api.github.com/repos/symfony/twilio-notifier/zipball/121d105d6a9dd49165c7fd1ada375bd63f8fb692",
+                "reference": "121d105d6a9dd49165c7fd1ada375bd63f8fb692",
                 "shasum": ""
             },
             "require": {
@@ -4713,7 +4713,7 @@
                 "twilio"
             ],
             "support": {
-                "source": "https://github.com/symfony/twilio-notifier/tree/v8.2.0"
+                "source": "https://github.com/symfony/twilio-notifier/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -4733,8 +4733,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-02T05:46:44+00:00",
-            "published-time": "2026-11-28T12:11:23+00:00"
+            "time": "2026-12-26T18:02:27+00:00",
+            "published-time": "2026-12-30T11:13:32+00:00"
         },
         {
             "name": "symfony/var-dumper",
