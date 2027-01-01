@@ -4359,22 +4359,23 @@
         },
         {
             "name": "symfony/slack-notifier",
-            "version": "v8.2.0",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/slack-notifier.git",
-                "reference": "3b7a733db4fff33edf54d3db8e2fe64894d32ba2"
+                "reference": "943c61ce4201947cd67f79a2fcdc847ded1dda6f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/slack-notifier/zipball/3b7a733db4fff33edf54d3db8e2fe64894d32ba2",
-                "reference": "3b7a733db4fff33edf54d3db8e2fe64894d32ba2",
+                "url": "https://api.github.com/repos/symfony/slack-notifier/zipball/943c61ce4201947cd67f79a2fcdc847ded1dda6f",
+                "reference": "943c61ce4201947cd67f79a2fcdc847ded1dda6f",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1",
                 "symfony/http-client": "^7.4|^8.0",
-                "symfony/notifier": "^8.2"
+                "symfony/notifier": "^8.2",
+                "symfony/polyfill-mbstring": "^1.0"
             },
             "type": "symfony-notifier-bridge",
             "autoload": {
@@ -4406,7 +4407,7 @@
                 "slack"
             ],
             "support": {
-                "source": "https://github.com/symfony/slack-notifier/tree/v8.2.0"
+                "source": "https://github.com/symfony/slack-notifier/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -4426,8 +4427,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T09:56:05+00:00",
-            "published-time": "2026-11-28T12:13:37+00:00"
+            "time": "2026-12-29T20:30:40+00:00",
+            "published-time": "2026-12-30T11:13:11+00:00"
         },
         {
             "name": "symfony/stopwatch",
@@ -4589,16 +4590,16 @@
         },
         {
             "name": "symfony/telegram-notifier",
-            "version": "v8.2.1",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/telegram-notifier.git",
-                "reference": "4bb410c2e53c18a4d4f22fafa4f1e8969160dc14"
+                "reference": "bf2cdcc237ef3f192c94b024c0bb6b690b35240a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/telegram-notifier/zipball/4bb410c2e53c18a4d4f22fafa4f1e8969160dc14",
-                "reference": "4bb410c2e53c18a4d4f22fafa4f1e8969160dc14",
+                "url": "https://api.github.com/repos/symfony/telegram-notifier/zipball/bf2cdcc237ef3f192c94b024c0bb6b690b35240a",
+                "reference": "bf2cdcc237ef3f192c94b024c0bb6b690b35240a",
                 "shasum": ""
             },
             "require": {
@@ -4637,7 +4638,7 @@
                 "telegram"
             ],
             "support": {
-                "source": "https://github.com/symfony/telegram-notifier/tree/v8.2.1"
+                "source": "https://github.com/symfony/telegram-notifier/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -4657,8 +4658,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-07T19:34:45+00:00",
-            "published-time": "2026-12-10T12:19:52+00:00"
+            "time": "2026-12-29T20:30:40+00:00",
+            "published-time": "2026-12-30T11:11:11+00:00"
         },
         {
             "name": "symfony/twilio-notifier",
